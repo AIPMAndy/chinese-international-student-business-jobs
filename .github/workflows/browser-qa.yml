@@ -6,6 +6,10 @@ on:
     branches: [main]
     paths:
       - 'scripts/build-site.mjs'
+      - 'scripts/check_seo.py'
+      - 'llms.txt'
+      - 'dist/llms.txt'
+      - '.github/workflows/pages.yml'
       - 'assets/app.js'
       - 'assets/source-workbench.js'
       - 'assets/style.css'
@@ -29,7 +33,7 @@ jobs:
         with:
           python-version: '3.12'
       - run: npm ci --ignore-scripts --no-audit --no-fund
-      - run: npm run build
+      - run: rm -f dist/llms.txt && npm run build
       - run: python3 scripts/check_seo.py
       - run: python3 -m pip install --disable-pip-version-check playwright==1.56.0
       - run: python3 -m playwright install --with-deps chromium

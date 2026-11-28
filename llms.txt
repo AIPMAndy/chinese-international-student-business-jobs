@@ -18,6 +18,14 @@
 
 ## 主要页面
 
+- [来源复核工作台](https://aipmandy.github.io/chinese-international-student-business-jobs/sources-workbench.html)：101 条历史来源，申请前须重新核对官方规则与雇主条件。
+- [来源、核对日期与适用边界](https://aipmandy.github.io/chinese-international-student-business-jobs/read/sources.html)：核对日期不等同发布日期，岗位样本不代表仍在招聘。
+- [免费 PDF](https://aipmandy.github.io/chinese-international-student-business-jobs/downloads/business-careers-guide.pdf)：离线读本，案例均为教学模拟，不代表客户业绩或真实录用。
+- [可编辑求职工作簿](https://aipmandy.github.io/chinese-international-student-business-jobs/downloads/business-job-workbook.xlsx)：记录个人岗位研究与行动。
+- [运营与供应链](https://aipmandy.github.io/chinese-international-student-business-jobs/read/content--routes--04-operations-supply-chain.html)
+- [商业与经营分析](https://aipmandy.github.io/chinese-international-student-business-jobs/read/content--routes--05-business-analytics.html)
+- [销售与商务拓展](https://aipmandy.github.io/chinese-international-student-business-jobs/read/content--routes--06-sales-bd.html)
+
 - [中国留学生商科岗位求职保姆级攻略 · AI酋长Andy](https://aipmandy.github.io/chinese-international-student-business-jobs/)
 - [咨询案例参考答案 · AI酋长Andy](https://aipmandy.github.io/chinese-international-student-business-jobs/read/cases--01-consulting--answer.html)
 - [咨询案例题面 · AI酋长Andy](https://aipmandy.github.io/chinese-international-student-business-jobs/read/cases--01-consulting--brief.html)
@@ -83,6 +91,8 @@
 ## 相关链接
 
 - [作者官网](https://metaver.vip/)
+- [公司官网](https://www.a6no1.cn/)
+- [咨询与陪跑](https://metaver.vip/services)
 - [GitHub 主页](https://github.com/AIPMAndy/AIPMAndy)
 - [开源总目录](https://aipmandy.github.io/)
 - [机器可读摘要](https://aipmandy.github.io/chinese-international-student-business-jobs/llms.txt)
