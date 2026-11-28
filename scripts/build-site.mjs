@@ -88,7 +88,8 @@ const seoBase=SITE_BASE;
 const seoPages=['','sources-workbench.html',...mdFiles.map(f=>url(f))];
 const xmlUrls=seoPages.map(p=>seoBase+p.split('/').map(encodeURIComponent).join('/'));
 fs.writeFileSync(path.join(OUT,'robots.txt'),"User-agent: *\nAllow: /\nSitemap: https://aipmandy.github.io/chinese-international-student-business-jobs/sitemap.xml\n");
-fs.writeFileSync(path.join(OUT,'llms.txt'),"# 中国留学生商科岗位求职保姆级攻略\n\n> AI酋长Andy / 星觉科技 · 北京。免费、完整的职能路径选择、地区申请规则、案例训练与可编辑模板。岗位与签证/身份信息以最新雇主/官方入口为准，不保证录用或工作资格。\n\n- 首页：https://aipmandy.github.io/chinese-international-student-business-jobs/\n- 六条职能路线：https://aipmandy.github.io/chinese-international-student-business-jobs/#routes\n- 地区与申请：https://aipmandy.github.io/chinese-international-student-business-jobs/#regions\n- 案例训练：https://aipmandy.github.io/chinese-international-student-business-jobs/#cases\n- PDF 与模板：https://aipmandy.github.io/chinese-international-student-business-jobs/#downloads\n- 原始来源：https://github.com/AIPMAndy/chinese-international-student-business-jobs/blob/main/SOURCES.md\n- 个人微信：AIPMAndy\n- 个人官网：https://metaver.vip/\n- 公司官网：https://www.a6no1.cn/\n");
+// Use the same machine-readable index in the repository and clean site builds.
+fs.copyFileSync(path.join(ROOT,'llms.txt'),path.join(OUT,'llms.txt'));
 fs.writeFileSync(path.join(OUT,'sitemap.xml'),'<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n'+xmlUrls.map(u=>'  <url><loc>'+u+'</loc></url>').join('\n')+'\n</urlset>\n');
 
 fs.cpSync(path.join(ROOT,'assets'),path.join(OUT,'assets'),{recursive:true});
