@@ -31,7 +31,7 @@ try:
     with sync_playwright() as playwright:
         browser = playwright.chromium.launch(headless=True, args=["--no-sandbox"])
         for width in (360, 390, 1280):
-            page = browser.new_page(viewport={"width": width, "height": 820})
+            page = browser.new_page(locale="zh-CN", viewport={"width": width, "height": 820})
             page.goto(base, wait_until="networkidle")
             assert page.locator("h1").count() == 1 and "岗位证据" in page.locator("h1").inner_text()
             assert page.locator('link[rel="canonical"]').get_attribute("href") == "https://aipmandy.github.io/chinese-international-student-business-jobs/"
@@ -94,7 +94,7 @@ try:
             page.close()
         # Test source-data fidelity, status filtering, real downloads and mobile layout.
         for width in (360, 390, 1280):
-            desk = browser.new_page(viewport={"width": width, "height": 820}, accept_downloads=True)
+            desk = browser.new_page(locale="zh-CN", viewport={"width": width, "height": 820}, accept_downloads=True)
             desk.emulate_media(reduced_motion="reduce")
             desk.goto(base + "/sources-workbench.html", wait_until="networkidle")
             assert desk.evaluate("getComputedStyle(document.documentElement).scrollBehavior") == "auto"
