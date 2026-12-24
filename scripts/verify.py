@@ -71,15 +71,24 @@ class Page(HTMLParser):
     def handle_data(self,data):self.text.append(data)
 
 dist=ROOT/'dist'; pages={p:Page(p.read_text()) for p in dist.rglob('*.html')}
+BRAND_HOMES = frozenset(('https://metaver.vip/', 'https://www.a6no1.cn/'))
+PUBLIC_SITES = {urlsplit(home).hostname for home in BRAND_HOMES}
+SERVICE_LINK = 'https://metaver.vip/services'
+SERVICE_PAGES = {'index.html', 'sources-workbench.html'}
+
 html_links=0
 for p,page in pages.items():
+    expected_brand_links = BRAND_HOMES
+    if p.relative_to(dist).as_posix() in SERVICE_PAGES:
+        expected_brand_links = BRAND_HOMES | {SERVICE_LINK}
+        check(page.refs.count(SERVICE_LINK) == 1, f'Expected a single public consultation link on {p.name}')
     check(page.viewport and page.lang=='zh-CN' and page.titles==1,f'Page metadata: {p.relative_to(ROOT)}')
     check('AIPMAndy' in ''.join(page.text),f'Brand missing: {p.relative_to(ROOT)}')
     check('**' not in ''.join(page.text),f'Unrendered bold markers: {p.relative_to(ROOT)}')
     for href in page.refs:
         parsed=urlsplit(href)
-        if parsed.netloc in ('metaver.vip','www.a6no1.cn'):
-            check(href in ('https://metaver.vip/','https://www.a6no1.cn/'),f'Malformed public brand URL: {p.relative_to(ROOT)} -> {href}')
+        if parsed.hostname in PUBLIC_SITES:
+            check(href in expected_brand_links, f'Malformed public brand URL: {p.relative_to(ROOT)} -> {href}')
         if parsed.scheme or parsed.netloc or href.startswith('data:'):continue
         html_links+=1
         part=unquote(parsed.path)
