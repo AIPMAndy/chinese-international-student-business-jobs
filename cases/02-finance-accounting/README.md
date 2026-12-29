@@ -17,4 +17,4 @@ A 的原始输入：[pnl-inputs.csv](pnl-inputs.csv)、[working-capital.csv](wor
 
 数据与案例为原创教学设计，版本 2026-11-13。真实岗位研究见[金融与会计路线](../../content/routes/02-finance-accounting.md)。
 
-作者：AI 酋长 Andy。微信 AIPMAndy；公众号 AI酋长Andy；个人官网 <https://metaver.vip/> ；公司官网 <https://www.a6no1.cn/> 。免费开放，不承诺录用或薪资。
+作者：AI酋长Andy。微信 AIPMAndy；公众号 AI酋长Andy；个人官网 <https://metaver.vip/> ；公司官网 <https://www.a6no1.cn/> 。免费开放，不承诺录用或薪资。

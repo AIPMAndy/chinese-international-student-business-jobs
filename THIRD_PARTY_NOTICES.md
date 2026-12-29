@@ -6,4 +6,4 @@
 - 网站构建使用 `marked`（MIT）；PDF 构建依赖 ReportLab、fontTools、lxml 等各自授权的软件。本仓库不打包这些运行时。
 - 工作簿生成使用 `@oai/artifact-tool`，不在本仓库重新分发。生成工作簿可由读者按 CONTENT_LICENSE.md 使用。
 
-作者：AI 酋长 Andy｜微信 AIPMAndy｜公众号 AI酋长Andy｜https://metaver.vip/｜https://www.a6no1.cn/
+作者：AI酋长Andy｜微信 AIPMAndy｜公众号 AI酋长Andy｜https://metaver.vip/｜https://www.a6no1.cn/

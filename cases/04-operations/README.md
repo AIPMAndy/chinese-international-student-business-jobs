@@ -79,4 +79,4 @@ English project bullet: “Independent supply-planning exercise with synthetic d
 
 English application excerpt: “I am applying for an entry-level planning or operations-analysis role. My attached exercise shows how I reconcile demand, receipts, capacity and cost, and how I communicate an exception. It is a synthetic exercise; I am seeking the opportunity to develop these skills in a real operating environment.”
 
-作者：AI 酋长 Andy。微信 AIPMAndy；公众号 AI酋长Andy；<https://metaver.vip/>；<https://www.a6no1.cn/>。
+作者：AI酋长Andy。微信 AIPMAndy；公众号 AI酋长Andy；<https://metaver.vip/>；<https://www.a6no1.cn/>。

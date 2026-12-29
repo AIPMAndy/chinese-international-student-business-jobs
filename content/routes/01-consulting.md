@@ -128,4 +128,4 @@ I am interested in the [office and service line] role because its focus on [spec
 
 复盘以相似岗位、地区、申请阶段为一组。小样本拒信不能证明“不适合咨询”，也不能证明“只差一份更漂亮的简历”。记录能观察到的事实，下一轮只改变一两个因素。
 
-**作者：AI 酋长 Andy**。微信 AIPMAndy；公众号 AI酋长Andy；[个人官网](https://metaver.vip/)；[公司官网](https://www.a6no1.cn/)。免费内容完整开放。咨询可用于方向判断、材料诊断和面试陪跑，不承诺录用或薪资。
+**作者：AI酋长Andy**。微信 AIPMAndy；公众号 AI酋长Andy；[个人官网](https://metaver.vip/)；[公司官网](https://www.a6no1.cn/)。免费内容完整开放。咨询可用于方向判断、材料诊断和面试陪跑，不承诺录用或薪资。

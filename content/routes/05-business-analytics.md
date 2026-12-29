@@ -132,4 +132,4 @@
 
 面试后记录自己在哪一步受阻：没听懂业务、数据检查不足、计算错误、建议不可执行，还是无法解释。只写“表达不好”很难改善；写“在解释构成效应时没有先说权重变化，下次用两组人数表讲清楚”，才有具体动作。
 
-作者：AI 酋长 Andy。微信 AIPMAndy；公众号 AI酋长Andy。个人官网 <https://metaver.vip/>；公司官网 <https://www.a6no1.cn/>。
+作者：AI酋长Andy。微信 AIPMAndy；公众号 AI酋长Andy。个人官网 <https://metaver.vip/>；公司官网 <https://www.a6no1.cn/>。

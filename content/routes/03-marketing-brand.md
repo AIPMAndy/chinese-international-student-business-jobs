@@ -128,4 +128,4 @@ P&G 官方招聘流程包含申请、评估与面试；评估类型取决于岗�
 
 最终只挑最能支撑目标岗位的两份附件。每份首页写问题、个人角色、资料性质和完成时间，让招聘方先判断相关性，再看细节。可以保留失败版本和修订记录，用它解释自己如何根据证据改变了想法。
 
-作者：AI 酋长 Andy。微信 AIPMAndy；公众号 AI酋长Andy。个人官网 <https://metaver.vip/>；公司官网 <https://www.a6no1.cn/>。
+作者：AI酋长Andy。微信 AIPMAndy；公众号 AI酋长Andy。个人官网 <https://metaver.vip/>；公司官网 <https://www.a6no1.cn/>。

@@ -83,7 +83,7 @@ PwC 示例会要求身份及签证信息，并涉及成绩转换说明；按公�
 
 ---
 
-作者：AI 酋长 Andy · 微信：AIPMAndy · 公众号：AI酋长Andy
+作者：AI酋长Andy · 微信：AIPMAndy · 公众号：AI酋长Andy
 
 个人官网：<https://metaver.vip/> · 公司官网：<https://www.a6no1.cn/>
 

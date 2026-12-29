@@ -22,4 +22,4 @@
 
 本仓库的外部发布仅限本项目。不要顺手修改作者主页、总导航、官网、其他留学生手册或旧仓库。
 
-作者：AI 酋长 Andy｜微信 AIPMAndy｜公众号 AI酋长Andy｜<https://metaver.vip/>｜<https://www.a6no1.cn/>
+作者：AI酋长Andy｜微信 AIPMAndy｜公众号 AI酋长Andy｜<https://metaver.vip/>｜<https://www.a6no1.cn/>
