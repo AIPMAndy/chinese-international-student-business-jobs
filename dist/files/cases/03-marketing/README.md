@@ -78,4 +78,4 @@ English project bullet: “Independent marketing exercise using synthetic data: 
 
 English application excerpt: “I am interested in an early-career marketing role focused on customer understanding and disciplined budget decisions. The attached independent exercise shows my calculations, recommendation and limitations. It uses synthetic data and does not represent commercial campaign results. I would welcome the opportunity to discuss how I would validate the assumptions with your team.”
 
-作者：AI 酋长 Andy。微信 AIPMAndy；公众号 AI酋长Andy；<https://metaver.vip/>；<https://www.a6no1.cn/>。
+作者：AI酋长Andy。微信 AIPMAndy；公众号 AI酋长Andy；<https://metaver.vip/>；<https://www.a6no1.cn/>。

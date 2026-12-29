@@ -17,4 +17,4 @@
 
 **来源：** 案例与数据为原创教学设计，版本 2026-11-13；公式是本案例口径。岗位训练依据见[咨询路线](../../content/routes/01-consulting.md)，不使用任何雇主的保密面试题。
 
-作者：AI 酋长 Andy。微信 AIPMAndy；公众号 AI酋长Andy；个人官网 <https://metaver.vip/> ；公司官网 <https://www.a6no1.cn/> 。免费开放，不承诺录用或薪资。
+作者：AI酋长Andy。微信 AIPMAndy；公众号 AI酋长Andy；个人官网 <https://metaver.vip/> ；公司官网 <https://www.a6no1.cn/> 。免费开放，不承诺录用或薪资。

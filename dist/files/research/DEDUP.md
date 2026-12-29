@@ -27,4 +27,4 @@
 4. 本版本全部候选人、项目、公司数值案例均为明确标注的教学模拟。不使用无法核实的客户故事。
 5. 不修改个人主页、总导航、个人官网、其他三个留学生项目或任何旧仓库。
 
-维护者：AI 酋长 Andy｜微信 AIPMAndy｜公众号 AI酋长Andy｜<https://metaver.vip/>｜<https://www.a6no1.cn/>
+维护者：AI酋长Andy｜微信 AIPMAndy｜公众号 AI酋长Andy｜<https://metaver.vip/>｜<https://www.a6no1.cn/>

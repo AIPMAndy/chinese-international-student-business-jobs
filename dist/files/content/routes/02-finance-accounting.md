@@ -135,4 +135,4 @@ I am applying for [exact role] because I want to develop my ability to [task fro
 
 把投行、财务轮岗、审计放在不同记录组。资格不符的拒绝先修目标范围；技术题失误先修基础；展示被反复追问数据来源就补证据；材料通过但工作资格受限就调整地区或雇主条件。不要把所有拒绝合成一个“金融成功率”，也不要凭几次面试判断某证必考。
 
-**作者：AI 酋长 Andy**。微信 AIPMAndy；公众号 AI酋长Andy；[个人官网](https://metaver.vip/)；[公司官网](https://www.a6no1.cn/)。免费内容完整开放。咨询承接方向判断、材料诊断与面试陪跑，不承诺录用或薪资。
+**作者：AI酋长Andy**。微信 AIPMAndy；公众号 AI酋长Andy；[个人官网](https://metaver.vip/)；[公司官网](https://www.a6no1.cn/)。免费内容完整开放。咨询承接方向判断、材料诊断与面试陪跑，不承诺录用或薪资。

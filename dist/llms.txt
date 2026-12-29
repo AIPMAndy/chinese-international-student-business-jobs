@@ -9,11 +9,27 @@
 - 语言：中文（zh-CN）
 - 最近更新：2026-11-26
 
+## 只读示例 · 咨询 · 案例面试
+
+- [问题与答案](https://aipmandy.github.io/chinese-international-student-business-jobs/for-agents.html#answer) 订单没少，怎么解释月利润少了 8 万元？
+- [演算说明与来源](https://aipmandy.github.io/chinese-international-student-business-jobs/for-agents.md)
+- [输入、预期输出与错误样例](https://aipmandy.github.io/chinese-international-student-business-jobs/task.json)
+
+在这道模拟题里，先按上期单均贡献计算渠道变化，再算食材、佣金和人工。四项各少赚 2 万元，月利润从 14 万元降到 6 万元。这个顺序解释了账面差额，具体原因还要调查。
+
+2026-11-13 版教学数据，单位为人民币元。各项归属取决于计算顺序，不代表客户业绩。 示例复核日期为 2026-12-29。按静态文件阅读，无需登录或提交数据。原文缺失时请说明缺口，不要补造结论。
+
+## 复核路径
+
+- [模拟咨询题面](https://aipmandy.github.io/chinese-international-student-business-jobs/read/cases--01-consulting--brief.html)
+- [订单与成本原始表](https://aipmandy.github.io/chinese-international-student-business-jobs/read/cases--01-consulting--printable-data.html)
+- [利润变化桥与计算顺序](https://aipmandy.github.io/chinese-international-student-business-jobs/read/cases--01-consulting--answer.html)
+
 ## 这是什么
 
 作者：AI酋长Andy｜流量 AI 联合创始人、星觉 AI 创始人 · 星觉科技 · 北京  
 微信：AIPMAndy  
-个人官网https://metaver.vip/ · 公司官网https://www.a6no1.cn/
+[个人官网](https://metaver.vip/) · [公司官网](https://www.a6no1.cn/)
 版本 1.0 · 2026-11-13。面向商科及相关专业的中国留学生，覆盖在读、毕业前、毕业后和回国申请。正文、模板、数据、题解和 PDF 完整免费开放。
 
 ## 主要页面

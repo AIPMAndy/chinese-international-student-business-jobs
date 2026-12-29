@@ -94,4 +94,4 @@ English project bullet: “Independent B2B sales simulation: researched four fic
 
 English application excerpt: “I am seeking an early-career sales-development role. My attached simulation shows account research, discovery, qualification and disciplined follow-up. I do not present simulated pipeline as sales results, and I would be keen to learn your team's qualification standards and customer processes.”
 
-作者：AI 酋长 Andy。微信 AIPMAndy；公众号 AI酋长Andy；<https://metaver.vip/>；<https://www.a6no1.cn/>。
+作者：AI酋长Andy。微信 AIPMAndy；公众号 AI酋长Andy；<https://metaver.vip/>；<https://www.a6no1.cn/>。

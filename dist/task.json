@@ -1,0 +1,59 @@
+{
+  "id": "profit-bridge",
+  "language": "zh-CN",
+  "mode": "read-only",
+  "reviewed": "2026-12-29",
+  "audience": "咨询 · 案例面试",
+  "question": "订单没少，怎么解释月利润少了 8 万元？",
+  "answer": "在这道模拟题里，先按上期单均贡献计算渠道变化，再算食材、佣金和人工。四项各少赚 2 万元，月利润从 14 万元降到 6 万元。这个顺序解释了账面差额，具体原因还要调查。",
+  "scope": "2026-11-13 版教学数据，单位为人民币元。各项归属取决于计算顺序，不代表客户业绩。",
+  "procedure": "上期利润加四项带符号的影响额，必须等于本期利润。差额按本期减上期计算。题面和计算过程见原始表与答案。",
+  "input": {
+    "prior_cny": 140000,
+    "impact_cny": {
+      "mix": -20000,
+      "ingredients": -20000,
+      "commission": -20000,
+      "labour": -20000
+    },
+    "current_cny": 60000
+  },
+  "expected_output": {
+    "change_cny": -80000,
+    "reconciled_cny": 60000
+  },
+  "invalid_example": {
+    "input": {
+      "prior_cny": 140000,
+      "impact_cny": {
+        "mix": -20000,
+        "ingredients": -20000,
+        "commission": -20000,
+        "labour": -20000
+      },
+      "current_cny": 70000
+    },
+    "error": "unreconciled",
+    "recovery": "四项不全、单位不一致或合计对不上时，先查期间和成本口径，不能用未说明的调整项填平差额。"
+  },
+  "next_step": "用原始数据重算佣金一项，再准备一个验证渠道变化原因的问题。",
+  "sources": [
+    {
+      "title": "模拟咨询题面",
+      "href": "read/cases--01-consulting--brief.html"
+    },
+    {
+      "title": "订单与成本原始表",
+      "href": "read/cases--01-consulting--printable-data.html"
+    },
+    {
+      "title": "利润变化桥与计算顺序",
+      "href": "read/cases--01-consulting--answer.html"
+    }
+  ],
+  "page": "for-agents.html#answer",
+  "source_format": "for-agents.md",
+  "guide": "index.html",
+  "canonical": "https://aipmandy.github.io/chinese-international-student-business-jobs/for-agents.html",
+  "notes": "相对链接从本文件所在目录解析。只读取和计算，缺失或冲突时停止推断。示例文件不接受提交。"
+}

@@ -84,4 +84,4 @@ English project bullet: “Independent business-analysis exercise using syntheti
 
 English application excerpt: “I am applying for a junior business-analysis role. The attached synthetic exercise demonstrates metric definition, reproducible calculations and a recommendation with explicit limitations. I distinguish observed differences from causal explanations and would be keen to learn your team's data and decision-making practices.”
 
-作者：AI 酋长 Andy。微信 AIPMAndy；公众号 AI酋长Andy；<https://metaver.vip/>；<https://www.a6no1.cn/>。
+作者：AI酋长Andy。微信 AIPMAndy；公众号 AI酋长Andy；<https://metaver.vip/>；<https://www.a6no1.cn/>。

@@ -50,11 +50,11 @@ const getTitle=f=>titles.get(f)||f;
 function navlinks(prefix=''){return `<a href="${prefix}index.html#routes">职能路线</a><a href="${prefix}index.html#regions">地区入口</a><a href="${prefix}index.html#cases">案例训练</a><a href="${prefix}index.html#downloads">免费下载</a><a href="${prefix}sources-workbench.html">来源核验</a>`;}
 function head(title,description,prefix='',homepage=false,route=''){
   const canonical=SITE_BASE+(homepage?'':route||'index.html');
-  const guide=homepage ? `<link rel="alternate" type="text/plain" href="${e(SITE_BASE)}llms.txt" title="AI 阅读指南">` : '';
+  const guide=homepage ? `<link rel="alternate" type="text/plain" href="${e(SITE_BASE)}llms.txt" title="AI 阅读指南"><link rel="help" href="for-agents.html" title="只读示例与来源"><link rel="stylesheet" href="example-note.css">` : '';
   const pageName=title+' · '+AUTHOR;
-  const ld=JSON.stringify({'@context':'https://schema.org','@type':'WebPage',name:title,url:canonical,inLanguage:'zh-CN',isAccessibleForFree:true,dateModified:'2026-11-15',author:{'@type':'Person',name:AUTHOR,url:'https://metaver.vip/'},publisher:{'@type':'Organization',name:'星觉科技',url:'https://www.a6no1.cn/'}}).replaceAll('<','\\u003c');
+  const ld=JSON.stringify({'@context':'https://schema.org','@type':'WebPage',name:title,url:canonical,inLanguage:'zh-CN',isAccessibleForFree:true,dateModified:homepage?'2026-12-29':'2026-11-15',author:{'@type':'Person',name:AUTHOR,url:'https://metaver.vip/'},publisher:{'@type':'Organization',name:'星觉科技',url:'https://www.a6no1.cn/'}}).replaceAll('<','\\u003c');
   const seo='<link rel="canonical" href="'+e(canonical)+'">'+'<meta name="robots" content="'+(route==='404.html'?'noindex,follow':'index,follow')+'">'+'<meta property="og:type" content="'+(homepage?'website':'article')+'">'+'<meta property="og:title" content="'+e(pageName)+'">'+'<meta property="og:description" content="'+e(description)+'">'+'<meta property="og:url" content="'+e(canonical)+'">'+'<meta property="og:image" content="'+e(OG_IMAGE)+'">'+'<meta property="og:image:width" content="1280">'+'<meta property="og:image:height" content="640">'+'<meta name="twitter:card" content="summary_large_image">'+'<meta name="twitter:image" content="'+e(OG_IMAGE)+'">'+'<script type="application/ld+json">'+ld+'</script>';
-  return `<!doctype html><html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="theme-color" content="#f7f7f1"><title>${e(title)} · ${e(AUTHOR)}</title>${seo}${guide}<meta name="description" content="${e(description)}"><link rel="icon" href="${prefix}assets/favicon.svg" type="image/svg+xml"><link rel="stylesheet" href="${prefix}assets/style.css"><script defer src="${prefix}assets/app.js"></script>${homepage?'<meta property="og:image:alt" content="商科案例集 · Business Cases"><meta name="twitter:image:alt" content="商科案例集 · Business Cases"><link rel="stylesheet" href="assets/field.css"><script defer src="assets/field.js"></script>':''}</head><body><a class="skip" href="#main">跳到正文</a>${homepage?`<header id="deskbar"><div class="bar-line"><a class="wordmark" href="index.html"><svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round" aria-hidden="true"><path d="M4 4v16h16V4zM9 4v16M15 4v16M4 10h16"/></svg><span data-en="Business Cases">商科案例集</span></a>
+  return `<!doctype html><html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="theme-color" content="#f7f7f1"><title>${e(title)} · ${e(AUTHOR)}</title>${seo}${guide}<meta name="description" content="${e(description)}"><link rel="icon" href="${prefix}assets/favicon.svg" type="image/svg+xml"><link rel="stylesheet" href="${prefix}assets/style.css"><script defer src="${prefix}assets/app.js"></script>${homepage?'<meta property="og:image:alt" content="商科案例集 · Business Cases"><meta name="twitter:image:alt" content="商科案例集 · Business Cases"><link rel="stylesheet" href="assets/field.css"><script defer fetchpriority="high" blocking="render" src="assets/field.js"></script>':''}</head><body><a class="skip" href="#main">跳到正文</a>${homepage?`<header id="deskbar"><div class="bar-line"><a class="wordmark" href="index.html"><svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round" aria-hidden="true"><path d="M4 4v16h16V4zM9 4v16M15 4v16M4 10h16"/></svg><span data-en="Business Cases">商科案例集</span></a>
 <nav id="main-nav" aria-label="主导航"><a href="#routes"><span data-en="Roles">职能路线</span></a><a href="#regions"><span data-en="Regions">地区</span></a><a href="#cases"><span data-en="Practice">案例训练</span></a><a href="#find"><span data-en="Search">搜索</span></a><a href="#downloads"><span data-en="Downloads">下载</span></a><a href="sources-workbench.html"><span data-en="Sources">来源</span></a></nav>
 <div class="bar-tools"><button type="button" class="locale" lang="en" data-locale>EN</button><button type="button" data-id class="wechat"><span data-en="WeChat">微信</span> <b>AIPMAndy</b><svg width="14" height="14" viewBox="0 0 16 16" stroke="currentColor" fill="none" aria-hidden="true"><rect x="6" y="5" width="8" height="9" rx="1.4"/><path d="M4 11H2V2h8v1"/></svg></button>
 <button class="drawer menu-button" aria-controls="main-nav" aria-expanded="false" aria-label="菜单" type="button"><svg width="20" viewBox="0 0 20 20" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M1 6h18M1 14h18"/></svg></button></div></div></header>`:`<header class="top"><div class="wrap nav"><a class="brand" href="${prefix}index.html">ANDY / CAREER NOTES<small>中国留学生 · 商科求职</small></a><button class="menu-button" type="button" aria-expanded="false" aria-controls="main-nav">菜单</button><nav id="main-nav" class="navlinks" aria-label="主要导航">${navlinks(prefix)}</nav></div></header>`}`;}
@@ -68,8 +68,8 @@ const mainDocCount=common.length+routeMeta.length+regionMeta.length;
 const sourceCount=new Set(allSources.map(x=>x.url)).size;
 const home=head('中国留学生商科岗位求职保姆级攻略','六条职能路线，按地区核验招聘入口与工作资格。完整中文攻略、可做案例、可编辑模板与精美 PDF 免费开放。','',true)+
 `<main id="main"><div class="wrap"><section class="front ledger">
-<div class="mast"><span>BUSINESS CASEBOOK</span><span data-en="International students · Business careers">中国留学生 · 商科求职</span><span data-en="Practice case / 01">教学模拟 / 01</span></div>
-<div class="brief"><h1><span data-en="One business case.">用一道商科题，</span><br><span data-en="A real work sample.">做出岗位证据。</span></h1>
+<div class="mast"><span>BUSINESS CASEBOOK</span><span data-en="International students · Business careers">中国留学生 · 商科求职</span><a class="practice-jump" href="#rehearsal"><span data-en="Profit drill">利润速算</span> <span aria-hidden="true">↓</span></a></div>
+<div class="brief"><h1 id="exercise-start" tabindex="-1"><span data-en="One business case.">用一道商科题，</span><br><span data-en="A real work sample.">做出岗位证据。</span></h1>
 <div class="links"><a class="go" href="#routes"><span data-en="Explore six roles">选我的职能</span><span aria-hidden="true"> ↗</span></a><a class="" href="read/content--00-start.html"><span data-en="Start here">读入门指南</span><span aria-hidden="true"> ↗</span></a><a class="" href="downloads/business-careers-guide.pdf"><span data-en="Guide PDF">下载 PDF</span><span aria-hidden="true"> ↗</span></a></div></div>
 <div class="paper">
 <div class="problem"><div class="code">01 / <span data-en="CONSULTING · RETAIL">咨询 · 门店经营</span></div>
@@ -85,7 +85,78 @@ const home=head('中国留学生商科岗位求职保姆级攻略','六条职能
 <div class="ledger-foot"><p class="fine" role="status" id="gap"><span data-en="¥40,000 below target">距离目标还差 ¥40,000</span></p>
 <button data-en="Reset to 25%" type="button" id="reset-rate">恢复 25%</button></div>
 </div></div><div class="subnote"><span data-en="All other costs held at current levels. Source chapters in Chinese.">按案例本期成本计算，其他条件不变。</span><button type="button" class="pass" data-pass><svg viewBox="0 0 24 24" width="17" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M9 14l6-6M14 13l3-3a4 4 0 1 0-6-6L8 7M10 11l-3 3a4 4 0 1 0 6 6l3-3"/></svg><span data-en="Share calculation">分享这次试算</span></button></div>
-</section><section id="routes" class="section"><div class="section-head"><div><p class="eyebrow">01 / CHOOSE YOUR FUNCTION</p><h2>六种职能，选一份工作样本。</h2></div><p>专业相同，可以做完全不同的工作。按你想解决的问题选择入口，继续对照真实 JD。</p></div><div class="filters" aria-label="按职能筛选"><button class="filter" data-filter="all" aria-pressed="true">全部路线</button>${routeMeta.map(r=>`<button class="filter" data-filter="${r.key}" aria-pressed="false">${e(r.name.split('与')[0])}</button>`).join('')}</div><p id="filter-status" class="visually-hidden" aria-live="polite">显示 6 条职能路线。</p><div class="route-grid">${routeMeta.map(r=>`<div class="route" data-key="${r.key}"><span class="num">ROUTE ${r.num}</span><h3>${r.name}</h3><p>${r.desc}</p><div class="result">${r.output}<br><a href="${url(r.file)}">进入这条路线 <span aria-hidden="true">→</span></a></div></div>`).join('')}</div></section>
+</section>
+<section id="rehearsal" class="rehearse margin" aria-labelledby="case-question" tabindex="-1">
+  <div class="review-grid">
+    <div class="case-heading">
+      <div class="review-label"><i aria-hidden="true"></i><span data-en="CASE 01 / MARGIN CHECK">案例 01 / 利润复核</span></div>
+      <div id="case-context"></div>
+      <p id="case-received" hidden><span data-en="You opened a shared exercise. The setup is the same. The answer is yours.">你打开了别人分享的练习。题目相同，答案由你选择。</span></p>
+      <p id="case-invalid" role="status" hidden><span data-en="Some settings are missing or expired. Check the example above and choose again.">部分设置缺失或已失效。请核对上方示例，再重新选择。</span></p>
+      <h2 id="case-question"><span data-en="Business cases and profit practice">商科案例与利润试算</span></h2>
+      <a class="adjust" href="#exercise-start"><span data-en="Edit the example">返回调整示例</span> ↑</a>
+    </div>
+    <div class="case-body">
+      <noscript>练习需要浏览器启用 JavaScript。下方指南仍可阅读。<br>Enable JavaScript for practice or keep reading the guide below.</noscript>
+      <div id="case-choices" hidden role="group" aria-labelledby="case-question">
+        <button type="button" data-answer="0" aria-pressed="false"><b aria-hidden="true">A</b><span></span></button>
+        <button type="button" data-answer="1" aria-pressed="false"><b aria-hidden="true">B</b><span></span></button>
+      </div>
+      <p id="case-cue" hidden><span data-en="Pick an answer for an explanation and a free debrief.">选一项查看理由，免费保存复盘。</span></p>
+      <div id="case-outcome" hidden>
+        <div id="review-detail" tabindex="-1">
+          <strong id="case-mark"></strong>
+          <p id="case-why"></p>
+          <p><b><span data-en="Try this">接下来</span></b> <span id="case-next"></span></p>
+        </div>
+        <div class="result-tools">
+          <button type="button" id="save-review"><span data-en="Download notes">下载复盘 TXT</span></button>
+          <button type="button" id="send-review"><span data-en="Copy exercise link">复制练习链接</span></button>
+        </div>
+        <p id="share-safe"><span data-en="Only the example settings travel with the link. Your answer and notes stay private.">链接仅含示例设置，不含你的答案或咨询内容。</span></p>
+        <p id="case-status" role="status"></p>
+        <div class="coaching-line">
+          <p><span data-en="Want to turn this exercise into an interview story?">想把这次练习讲成自己的面试案例？</span></p>
+          <button type="button" id="open-brief"><span data-en="Prepare a coaching brief">准备求职咨询提纲</span> →</button>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+<aside id="worked-example" aria-labelledby="worked-question">
+<div><p class="note-topic"><span data-en="Consulting · Case interview">咨询 · 案例面试</span></p>
+<h2 id="worked-question"><span data-en="How can monthly profit fall by RMB 80,000 on flat order volume?">订单没少，怎么解释月利润少了 8 万元？</span></h2>
+<p class="note-answer"><span data-en="In this exercise, apply the prior contribution margins to the channel mix, then account for ingredients, commissions and labour. Each reduces profit by RMB 20,000, taking it from RMB 140,000 to 60,000. This reconciles the gap without proving causation.">在这道模拟题里，先按上期单均贡献计算渠道变化，再算食材、佣金和人工。四项各少赚 2 万元，月利润从 14 万元降到 6 万元。这个顺序解释了账面差额，具体原因还要调查。</span></p>
+<div class="note-links"><a href="for-agents.html"><span data-en="Review steps and sources">查看步骤与来源</span> ↗</a><a href="task.json"><span data-en="Read-only JSON sample">只读示例 JSON</span></a></div></div>
+</aside>
+<dialog id="coaching" class="margin" aria-labelledby="brief-title" aria-describedby="brief-intro">
+  <div class="sheet-body">
+    <div class="sheet-top"><span>ANDY / <span data-en="CAREER COACHING">求职咨询</span></span><button type="button" id="close-brief"><span data-en="Close">关闭</span> ×</button></div>
+    <h2 id="brief-title"><span data-en="What would you like to ask?">先整理你想问的问题</span></h2>
+    <p id="brief-intro"><span data-en="Optional paid coaching covers project storytelling and mock interviews. Confirm scope, fees and timing separately. Practice and downloads stay free.">可付费请导师帮你梳理项目经历或准备模拟面试。服务范围、费用与时间需另行确认。练习和下载一直免费。</span></p>
+    <div class="brief-topic"><span data-en="Turning a margin analysis into a business case">把利润拆解写成商科案例</span></div>
+    <form id="brief-form" novalidate>
+      <label for="brief-goal"><span data-en="What would you like to improve?">你想改进什么？</span></label>
+      <select id="brief-goal"><option value="resume" data-en="A project on my résumé">简历中的项目经历</option><option value="practice" data-en="Mock interview and feedback">模拟面试与反馈</option></select>
+      <label for="brief-question"><span data-en="Target role and one question">目标岗位和一个具体问题</span></label>
+      <p id="brief-hint"><span data-en="Use 6–180 characters. Omit names, phone numbers, IDs and confidential information.">6 至 180 个字符。请勿填姓名、电话、证件号或公司机密。</span></p>
+      <textarea id="brief-question" rows="3" required maxlength="180" aria-describedby="brief-hint brief-error" autocomplete="off"></textarea>
+      <p id="brief-error" role="alert"></p>
+      <button class="brief-go" type="submit"><span data-en="Preview brief">预览提纲</span></button>
+    </form>
+    <div id="brief-output" hidden>
+      <label for="brief-preview"><span data-en="Coaching brief · Not sent">咨询提纲 · 尚未发送</span></label>
+      <textarea id="brief-preview" rows="6" readonly></textarea>
+      <button class="brief-go" type="button" id="copy-brief"><span data-en="Copy brief">复制提纲</span></button>
+    </div>
+    <div class="brief-reach"><button type="button" id="brief-contact"><span data-en="Copy WeChat ID">复制微信号</span> <b>AIPMAndy</b></button>
+      <a href="https://metaver.vip/services" target="_blank" rel="noopener noreferrer"><span data-en="See coaching services">查看服务说明</span> ↗</a>
+    </div>
+    <p id="brief-update" role="status"></p>
+    <p class="private-note"><span data-en="Send the brief to Andy yourself if you want a consultation. This page sends nothing and takes no payment. Closing clears the draft.">如需咨询，请自行将提纲发给 Andy。本站不发送、不收款，关闭窗口即清空草稿。</span></p>
+  </div>
+</dialog>
+<section id="routes" class="section"><div class="section-head"><div><p class="eyebrow">01 / CHOOSE YOUR FUNCTION</p><h2>六种职能，选一份工作样本。</h2></div><p>专业相同，可以做完全不同的工作。按你想解决的问题选择入口，继续对照真实 JD。</p></div><div class="filters" aria-label="按职能筛选"><button class="filter" data-filter="all" aria-pressed="true">全部路线</button>${routeMeta.map(r=>`<button class="filter" data-filter="${r.key}" aria-pressed="false">${e(r.name.split('与')[0])}</button>`).join('')}</div><p id="filter-status" class="visually-hidden" aria-live="polite">显示 6 条职能路线。</p><div class="route-grid">${routeMeta.map(r=>`<div class="route" data-key="${r.key}"><span class="num">ROUTE ${r.num}</span><h3>${r.name}</h3><p>${r.desc}</p><div class="result">${r.output}<br><a href="${url(r.file)}">进入这条路线 <span aria-hidden="true">→</span></a></div></div>`).join('')}</div></section>
 <section class="section split"><div><p class="eyebrow">02 / EVIDENCE BEFORE APPLICATION</p><h2>每一步，留下能检查的成果。</h2><ol class="steps"><li><strong>确认你能通过哪个入口申请</strong><span>毕业时间、工作资格、语言与雇主条件分别核对。</span></li><li><strong>用岗位要求检验现有经历</strong><span>把本人动作、证据、缺口和下一步写进表格。</span></li><li><strong>完成对应职能的工作样本</strong><span>有数据、有计算、有取舍，能解释结论的边界。</span></li><li><strong>带着记录进入下一轮</strong><span>保存提交版本和真实反馈，每次调整一个主要问题。</span></li></ol><a href="${url('content/01-function-choice.md')}">查看完整职能选择方法 →</a></div><div class="note-panel"><span class="label">真实岗位研究 / 2026-11-13</span><h3>同样叫 Analyst，<br>工作可能完全不同。</h3><div class="job-note"><strong>McKinsey / Business Analyst</strong><p>研究、分析与建议交付；办公室当地语言需要单独核对。</p><a href="https://www.mckinsey.com/careers/search-jobs/jobs/businessanalyst-15136">官方岗位原文 ↗</a></div><div class="job-note"><strong>Amazon / Business Analyst Intern</strong><p>SQL 与经营分析；美国该批次明确不提供签证担保。</p><a href="https://www.amazon.jobs/en/jobs/10575250/business-analyst-intern-summer-2027">官方岗位原文 ↗</a></div><div class="job-note"><strong>P&G / Brand Manager Graduate Entry</strong><p>德国样本同时要求英语与德语，材料要求包括成绩证明。</p><a href="https://pg.wd5.myworkdayjobs.com/1000/job/Brand-Manager---Graduate-Entry--m-f-d-_R000153296">官方岗位原文 ↗</a></div><p class="meta">以上是能力与条件样本。申请前重新确认在招状态，不外推到其他办公室或岗位。</p></div></section>
 <section id="regions" class="section"><div class="section-head"><div><p class="eyebrow">03 / READ THE LOCAL RULES</p><h2>地区不同，路径分别核实。</h2></div><p>按国家与地区查招聘入口、时间窗口、材料和资格。已核实规则、待确认条件和覆盖缺口分开写明。</p></div><div class="regions">${regionMeta.map(r=>`<div class="region-row"><h3>${r.name}</h3><p>${r.desc}</p><a href="${url(r.file)}">查看路径 →</a></div>`).join('')}</div><p class="meta" style="margin-top:18px">非洲、南美洲不在本册范围；入口覆盖不代表每个国家都已研究全部职能。</p></section>
 <section id="cases" class="section"><div class="section-head"><div><p class="eyebrow">04 / PRACTISE THE WORK</p><h2>拿到题目，先独立做一遍。</h2></div><p>先独立做，再对照答案。全部为教学模拟，含可编辑数据、算式、评分与追问，不代表客户经历或商业业绩。</p></div><div class="case-grid">${routeMeta.map(r=>`<div class="case-card"><span class="num">${r.num}</span><div><h3>${r.caseName}</h3><p>${r.caseDesc}</p><a href="${url(r.case)}">打开题目与答案 →</a></div></div>`).join('')}</div></section>
@@ -94,7 +165,7 @@ const home=head('中国留学生商科岗位求职保姆级攻略','六条职能
 <section class="contact"><div><p class="eyebrow">OPTIONAL / 作者咨询服务</p><h3>围绕你的具体情况，做一次判断。</h3><p>职业方向判断、申请材料诊断、面试陪跑。免费内容可独立使用，咨询不承诺录用或薪资。</p></div><div><p><strong>${AUTHOR}</strong><br>${AUTHOR_TITLE} · 星觉科技 · 北京<br>微信：AIPMAndy<br>联系时注明：地区、毕业时间、目标职能和卡点。</p><div class="contact-links"><button id="copy-wechat" class="copy" type="button">复制微信 AIPMAndy</button><a class="button secondary" href="https://metaver.vip/">个人官网 ↗</a><a class="button secondary" href="https://www.a6no1.cn/">公司官网 ↗</a><a class="button secondary" href="https://metaver.vip/services">咨询与陪跑 ↗</a></div><p id="copy-status" class="copy-status" aria-live="polite"></p></div></section></div><div class="byline"><div><strong data-en="By Andy">作者 Andy</strong><button data-id type="button"><span data-en="Copy WeChat">复制微信</span> <b>AIPMAndy</b></button></div>
 <div><a href="https://metaver.vip/"><span data-en="Personal site">个人官网</span> ↗</a><a href="https://www.a6no1.cn/"><span data-en="Company site">公司官网</span> ↗</a><a href="https://x.com/AIPMAndy">X @AIPMAndy ↗</a><a href="https://github.com/AIPMAndy/chinese-international-student-business-jobs">GitHub ↗</a><a href="llms.txt"><span data-en="AI guide (Chinese)">AI 阅读指南</span> ↗</a></div></div>
 <div id="notice-line" aria-live="polite" role="status"></div>
-<dialog id="manual"><form method="dialog"><label><span></span><input type="text" readonly></label><button value="close"><span data-en="Close">关闭</span></button></form></dialog></main><script src="assets/search-index.js"></script>`+footer();
+<dialog id="manual"><form method="dialog"><label><span></span><input type="text" readonly></label><button value="close"><span data-en="Close">关闭</span></button></form></dialog></main>`+footer();
 fs.writeFileSync(path.join(OUT,'index.html'),home);
 
 const SOURCE_TYPES={employer_jd:'岗位原文',employer_program:'雇主项目',employer_assessment:'面试评估',government:'政府官方',university:'学校官方',qualification:'资格要求'};
@@ -109,11 +180,12 @@ const sourcePage=sourceHead+'<main id="main" class="wrap source-desk"><section c
 fs.writeFileSync(path.join(OUT,'sources-workbench.html'),sourcePage);
 
 const seoBase=SITE_BASE;
-const seoPages=['','sources-workbench.html',...mdFiles.map(f=>url(f))];
+const seoPages=['','for-agents.html','sources-workbench.html',...mdFiles.map(f=>url(f))];
 const xmlUrls=seoPages.map(p=>seoBase+p.split('/').map(encodeURIComponent).join('/'));
 fs.writeFileSync(path.join(OUT,'robots.txt'),"User-agent: *\nAllow: /\nSitemap: https://aipmandy.github.io/chinese-international-student-business-jobs/sitemap.xml\n");
 // Use the same machine-readable index in the repository and clean site builds.
 fs.copyFileSync(path.join(ROOT,'llms.txt'),path.join(OUT,'llms.txt'));
+for (const asset of ["for-agents.html", "for-agents.md", "task.json", "example-note.css"]) fs.copyFileSync(path.join(ROOT,asset),path.join(OUT,asset));
 fs.writeFileSync(path.join(OUT,'sitemap.xml'),'<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n'+xmlUrls.map(u=>'  <url><loc>'+u+'</loc></url>').join('\n')+'\n</urlset>\n');
 
 fs.cpSync(path.join(ROOT,'assets'),path.join(OUT,'assets'),{recursive:true});

@@ -132,4 +132,4 @@ Salesforce 官方销售职业页将 SDR/BDR、AE 等分开介绍，并说明面�
 
 最后准备对雇主的具体问题：岗位负责哪段过程，合格机会如何定义，客户区域和语言是什么，新人怎样获得产品支持，考核数据怎样记录。薪酬中的固定与浮动部分也应在实际沟通中核对，不用行业传闻代替书面条款，更不能将目标提成理解为保证收入。
 
-作者：AI 酋长 Andy。微信 AIPMAndy；公众号 AI酋长Andy。个人官网 <https://metaver.vip/>；公司官网 <https://www.a6no1.cn/>。
+作者：AI酋长Andy。微信 AIPMAndy；公众号 AI酋长Andy。个人官网 <https://metaver.vip/>；公司官网 <https://www.a6no1.cn/>。

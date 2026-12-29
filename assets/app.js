@@ -26,28 +26,18 @@
  if(input&&results&&status){
 
     // The index is a local file. An unavailable index must not look like an empty search.
-    let retrying=false;
+    // The guide index is much bigger than the UI. Request it only for a search.
+    let loading=false,failed=false;
     function indexUnavailable(){
       if(Array.isArray(window.GUIDE_SEARCH) && window.GUIDE_SEARCH.length) return false;
-      const english=en();
-      results.replaceChildren();
-      results.setAttribute('aria-busy',String(retrying));
-      status.textContent=retrying
-        ? (english?'Loading the search index…':'正在加载搜索索引…')
-        : (english?'Search is unavailable. Retry or browse the chapters below.':'搜索索引未能加载。请重试，或直接从目录阅读。');
-      if(retrying) return true;
-      const again=document.createElement('button');
-      again.type='button';again.dataset.retry='';
-      again.textContent=english?'Retry search':'重新加载搜索';
-      again.addEventListener('click',()=>{
-        if(retrying)return;
-        retrying=true;
-        input.focus({preventScroll:true});
-        indexUnavailable();
+      if(!input.value.trim())return false;
+      if(!loading && !failed){
+        loading=true;
         const script=document.createElement('script');
         const finish=()=>{
-          retrying=false;
           script.remove();
+          loading=false;
+          failed=!Array.isArray(window.GUIDE_SEARCH)||!window.GUIDE_SEARCH.length;
           results.setAttribute('aria-busy','false');
           render();
         };
@@ -55,6 +45,21 @@
         script.onload=finish;
         script.onerror=finish;
         document.head.append(script);
+      }
+      const english=en();
+      results.replaceChildren();
+      results.setAttribute('aria-busy',String(loading));
+      status.textContent=loading
+        ? (english?'Loading the search index…':'正在加载搜索索引…')
+        : (english?'Search is unavailable. Retry or browse the chapters below.':'搜索索引未能加载。请重试，或直接从目录阅读。');
+      if(loading)return true;
+      const again=document.createElement('button');
+      again.type='button';again.dataset.retry='';
+      again.textContent=english?'Retry search':'重新加载搜索';
+      again.addEventListener('click',()=>{
+        failed=false;
+        input.focus({preventScroll:true});
+        render();
       });
       results.append(again);
       return true;

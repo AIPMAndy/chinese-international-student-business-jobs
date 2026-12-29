@@ -128,4 +128,4 @@
 
 写申请材料时，一句“精通运营”可以替换为清晰范围：“我能在表格中核对库存滚动并解释交期与仓容取舍，尚未操作企业系统。”这种范围明确的表达，让面试官更容易判断你可以从哪类任务开始，也给下一步学习留下可检查的目标。
 
-作者：AI 酋长 Andy。微信 AIPMAndy；公众号 AI酋长Andy。个人官网 <https://metaver.vip/>；公司官网 <https://www.a6no1.cn/>。
+作者：AI酋长Andy。微信 AIPMAndy；公众号 AI酋长Andy。个人官网 <https://metaver.vip/>；公司官网 <https://www.a6no1.cn/>。

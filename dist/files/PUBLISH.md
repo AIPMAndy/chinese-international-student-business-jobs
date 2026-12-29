@@ -1,6 +1,6 @@
 # 发布状态与复现
 
-作者：AI 酋长 Andy｜微信 AIPMAndy｜公众号 AI酋长Andy｜[个人官网](https://metaver.vip/)｜[公司官网](https://www.a6no1.cn/)
+作者：AI酋长Andy｜微信 AIPMAndy｜公众号 AI酋长Andy｜[个人官网](https://metaver.vip/)｜[公司官网](https://www.a6no1.cn/)
 
 核对日期：2026-11-13。发布范围与完成标准以 [DEPLOYMENT.md](DEPLOYMENT.md) 为准。只有远程提交、工作流和实际访问均已核实，才标记为正式发布成功。
 
